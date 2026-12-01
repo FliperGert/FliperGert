@@ -1,16 +1,23 @@
-## Hi there 👋
+# Привет! Я Максим Торсунов 👋
 
-<!--
-**FliperGert/FliperGert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент 2 курса направления **«Прикладная математика и информатика» (ПГНИУ, выпуск 2029)**.
+Ищу стажировку на позицию **ML-инженера** или **аналитика данных**.
 
-Here are some ideas to get you started:
+### 🛠 Стек и навыки
+* **Языки и БД:** Python, SQL (PostgreSQL, PL/pgSQL)
+* **Математика:** Теория вероятностей, математическая статистика, продуктовые метрики
+* **Инструменты:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Избранные проекты
+
+1. **[Тестовое задание ML-инженера (Авито 2024)](https://github.com)**
+   * Аналитическое решение 5 задач по теории вероятностей, продуктовым метрикам и поиску причин падения продаж.
+   * Написание SQL-запросов для расчёта показателей на PostgreSQL и проектирование метода оценки доли фальшивых отзывов.
+
+2. **[LaboratorySQL: генератор ID для столбцов](https://github.com)**
+   * Разработка хранимой функции `next_val(таблица, столбец)` на PL/pgSQL с рекурсивным получением идентификаторов и защитой от SQL-инъекций.
+   * Тестирование на сценарии из 25 шагов с пошаговой документацией.
+
+### 📫 Контакты
+* **Telegram:** [@Wertyuesh](https://t.me)
+* **Email:** xser234@gmail.com
